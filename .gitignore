@@ -1,0 +1,12 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore pytest cache
+.pytest_cache/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore generated XML reports
+reports/*.xml
